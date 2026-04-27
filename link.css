@@ -1,0 +1,51 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul{
+    background-color: gray;
+    width: 350px;
+    padding: 10px;
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: white;
+    padding: 10px;
+}
+
+.dropbtn{
+    padding: 12px 14px;
+    text-align: center;
+}
+
+ul li a:hover{
+    background-color: red;
+}
+
+.dropdown{
+    position: relative;
+}
+
+.dropdown-content{
+    display: none;
+}
+
+.dropdown-content a{
+    display: block;
+    padding: 10px 12px;
+}
+
+.dropdown-content a:hover{
+    background-color: slateblue;
+    color: goldenrod;
+}
+
+.dropdown:hover .dropdown-content{
+    display: block;
+}

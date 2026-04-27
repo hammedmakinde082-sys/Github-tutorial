@@ -1,0 +1,49 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+.container .about{
+    background-color: darkslateblue;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 150px;
+}
+
+.container .about h1, p{
+    color: white;
+}
+
+.container .section{
+    margin-top: 20px;
+    padding: 15px;
+}
+
+input[type=text], input[type=email], input[type=number], select, textarea{
+    display: block;
+    padding: 8px;
+    margin-bottom: 10px;
+    margin-top: 5px;
+}
+
+input, select, textarea, number{
+    border: 1px solid grey;
+}
+
+input:hover, select:hover, textarea:hover, number:hover{
+    border: 2px solid orangered;
+    border-radius: 5px;
+}
+
+button{
+    background-color: orangered;
+    border: none;
+    color: white;
+    padding: 10px;
+    width: 200px;
+    border-radius: 5px;
+}
+
