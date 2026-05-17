@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .dropdown{
+        position: relative;
+        background-color: green;
+        padding: 18px;
+        width: 130px;
+        color: white;
+        text-align: center;
+    }
+
+    .dropdown-content{
+        position: absolute;
+        display: none;
+        min-width: 200px;
+    }
+
+     ul li{
+        list-style: none;
+        background-color: grey;
+        padding: 16px;
+        color: white;
+        width: 130p;
+        display: block;
+    }
+
+    .dropdown-content li:hover{
+        background-color: powderblue;
+        color: black;
+    }
+
+    .dropdown:hover .dropdown-content{
+        display: block;
+    }
+
+    .dropdown{
+        color: rgb(red, green, blue);
+    }
+</style>
+<body>
+    <nav>
+    <!-- <ul>
+            <li><a href="#" class="active">Home</a></li>
+            <li><a href="#">News</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">About</a></li>
+        </ul> -->
+    </nav>
+
+    <div class="dropdown">Dropdown Menu
+        <ul class="dropdown-content">
+            <li>List 1</li>
+            <li>List 2</li>
+            <li>List 3</li>
+        </ul>
+    </div>
+</body>
+</html>
